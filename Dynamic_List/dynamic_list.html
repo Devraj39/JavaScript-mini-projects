@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Dynamic_list.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Add Person</h2>
+
+        <div class="form">
+            <input type="text" id="name" placeholder="Enter Name">
+            <input type="number" id="age" placeholder="Enter Age">
+            <input type="text" id="country" placeholder="Enter Country">
+            <button onclick="addPerson()">Add</button>
+        </div>
+
+        <h3>Search by Name</h3>
+        <input type="text" id="search" placeholder="Search..." onkeyup="searchPerson()">
+
+        <h3>Person List</h3>
+
+        <table id="personTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Country</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="dynamic_list.js"></script>
+</body>
+</html>

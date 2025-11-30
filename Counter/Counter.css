@@ -5,16 +5,20 @@
 
 #countlabel{
     font-size: xx-large;
-    height: 100px;
+    margin-left:  140px;
+    margin-bottom: 50px;
 }
 .container{
     position: relative;
-    left: 100px;
+    margin: 100px 550px;
 
 }
 .buttons{
     display: flex;
+}
+
+#inc,#reset,#dec{
     height: 50px;
-    width: 300px;
-    margin: 20px;
+    width: 200px;
+    margin-right: 10px;
 }
