@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <form>
+        <br>
+        <input type="text" placeholder="Enter you name" id="name"> <br><br>
+        <div id="hide">
+            <small>Your name should be atleast 3 alphabets
+            </small><br>
+        </div>
+
+        <input type="email" placeholder="Enter your e-mail" id="email"> <br><br>
+        <input type="password" placeholder="Password" id="password"> <br><br>
+        <div id="pass_block">
+            <small id="len">Password length should be grater than 7</small><br>
+            <small id="capital">Atleast 1 alphabet should be capital <br></small>
+            <small id="num">Atleast 1 number <br></small>
+            <small id="ch">Atleast 1 special character</small><br>
+        </div>
+        <select>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select><br><br>
+
+        <textarea placeholder="Tell us about yourself"></textarea><br><br>
+        <input type="submit">
+
+        <script src="form.js"></script>
+    </form>
+</body>
+</html>
+
+

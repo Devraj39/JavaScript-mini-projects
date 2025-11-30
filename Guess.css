@@ -1,0 +1,31 @@
+.box{
+    height: 200px;
+    width: 300px;
+    border: 20px solid black;
+    box-shadow: 5px 5px 2px black;
+    margin: 200px 0px 0px 550px;
+}
+
+#input{
+    margin: 30px 10px 30px 40px;
+}
+
+#message{
+    margin-left: 20px;
+}
+
+#chances{
+    margin: 10px 0px 0px 900px;
+    
+    font-size: large;
+}
+
+#output{
+    margin: 10px;
+}
+
+#reset{
+    margin: 50px 610px;
+    height: 70px;
+    width: 200px;
+}

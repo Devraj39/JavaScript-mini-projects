@@ -1,0 +1,10 @@
+#text-box{
+    height: 500px;
+    width: 700px;
+    margin: 100px 0px 0px 0px;
+    font-size: xx-large;
+}
+.counter{
+    margin-left: 670px;
+    display: flex;
+}

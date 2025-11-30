@@ -1,0 +1,9 @@
+#hide{
+    display: none;
+}
+#name{
+    border: 2px solid black;
+}
+#pass_block{
+    display: none;
+}

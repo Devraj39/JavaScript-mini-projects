@@ -1,0 +1,20 @@
+*{
+    padding:0px;
+    margin: 0px;
+}
+
+#countlabel{
+    font-size: xx-large;
+    height: 100px;
+}
+.container{
+    position: relative;
+    left: 100px;
+
+}
+.buttons{
+    display: flex;
+    height: 50px;
+    width: 300px;
+    margin: 20px;
+}

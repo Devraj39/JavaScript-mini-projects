@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(151, 222, 194);
+}
+.box{
+    height: 290px;
+    width: 290px;
+    display: flex;
+    margin: 100px 500px ;
+}
+
+.boxes{
+    height: 90px;
+    width: 90px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: xx-large;
+    background-color: rgb(137, 214, 59);
+
+}
+
+.boxes:hover{
+    height: 93px;
+    width: 93px;
+}

@@ -1,0 +1,18 @@
+.form{
+   
+    width: 700px;
+    border: 2px solid black;
+    
+    margin: 100px;
+    padding: 50px;
+    justify-content: space-between;
+    box-shadow: 0px 10px 10px rgba(0,0,0,0.2);
+}
+
+
+.output{
+    display: flex;
+}
+.output p{
+    margin-right: 10px;
+}
